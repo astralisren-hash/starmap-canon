@@ -1,0 +1,37 @@
+[
+  {
+    "id": "codex.origin",
+    "type": "codex",
+    "slug": "00_origin",
+    "title": "Origin",
+    "path": "codex/00_origin.md"
+  },
+  {
+    "id": "codex.scope",
+    "type": "codex",
+    "slug": "01_scope",
+    "title": "Scope",
+    "path": "codex/01_scope.md"
+  },
+  {
+    "id": "codex.modes",
+    "type": "codex",
+    "slug": "02_modes",
+    "title": "Modes",
+    "path": "codex/02_modes.md"
+  }  ,
+  {
+    "id": "codex.states",
+    "type": "codex",
+    "slug": "03_states",
+    "title": "States",
+    "path": "codex/03_states.md"
+  },
+  {
+    "id": "codex.transitions",
+    "type": "codex",
+    "slug": "04_transitions",
+    "title": "Transitions",
+    "path": "codex/04_transitions.md"
+  }
+]

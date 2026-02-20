@@ -1,0 +1,3 @@
+# Origin
+
+StarMap is an observational system...
