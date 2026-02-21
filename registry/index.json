@@ -4,34 +4,44 @@
     "type": "codex",
     "slug": "00_origin",
     "title": "Origin",
-    "path": "codex/00_origin.md"
+    "path": "codex/00_origin.md",
+    "section": "Core",
+    "order": 0
   },
   {
     "id": "codex.scope",
     "type": "codex",
     "slug": "01_scope",
     "title": "Scope",
-    "path": "codex/01_scope.md"
+    "path": "codex/01_scope.md",
+    "section": "Core",
+    "order": 1
   },
   {
     "id": "codex.modes",
     "type": "codex",
     "slug": "02_modes",
     "title": "Modes",
-    "path": "codex/02_modes.md"
+    "path": "codex/02_modes.md",
+    "section": "Core",
+    "order": 2
   }  ,
   {
     "id": "codex.states",
     "type": "codex",
     "slug": "03_states",
     "title": "States",
-    "path": "codex/03_states.md"
+    "path": "codex/03_states.md",
+    "section": "Core",
+    "order": 3
   },
   {
     "id": "codex.transitions",
     "type": "codex",
     "slug": "04_transitions",
     "title": "Transitions",
-    "path": "codex/04_transitions.md"
+    "path": "codex/04_transitions.md",
+    "section": "Core",
+    "order": 4
   }
 ]
